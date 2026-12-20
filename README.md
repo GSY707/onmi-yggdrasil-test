@@ -195,3 +195,7 @@ P1-NR1 已以 `PASS_P1_NR1_MEASUREMENT_QUALIFICATION` 封存，两根 seal 为 `
 ## 文件治理原则
 
 归档代表降级为历史证据，不代表删除。后续实现 V2 时应直接创建新的 V2-A 代码和测试，删除或重写旧契约，不在旧代理代码上添加兼容 wrapper。
+
+## License
+
+Our original implementation and test code is offered under [AOL-Permissive-NA-1.0](LICENSE) starting with this change. Previously released versions retain their terms. Third-party materials retain their own terms. Experiment inputs, generated artifacts, and any third-party material are outside the new grant.
